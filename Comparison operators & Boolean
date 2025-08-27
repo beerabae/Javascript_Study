@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>[주피터] Javascript 비교연산자 공부</title>
+          <style>
+            .a{color:blueviolet;}
+        </style>
+    </head>
+    <body>
+        <h1 class="a">Comparison operators & Boolean</h1>
+        <h2>===</h2>
+        <h3>1===1</h3>
+        <script>
+            document.write(1===1)
+        </script>
+        <h3>1===3</h3>
+        <script>
+            document.write(1===3)
+        </script>
+    </body>
+</html>
